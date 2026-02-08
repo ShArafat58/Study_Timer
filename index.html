@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Timer - Stay Focused</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Landing Page -->
+    <div id="mainPage" class="page active">
+        <div class="container">
+            <h1 class="main-title">Study Timer</h1>
+            <p class="subtitle">Choose your focus mode</p>
+            <div class="card-container">
+                <div class="card-3d" onclick="navigateTo('stopwatch')">
+                    <div class="card-icon">⏱️</div>
+                    <h2>Stopwatch</h2>
+                    <p>Simple time tracking</p>
+                </div>
+                <div class="card-3d" onclick="navigateTo('studyTimer')">
+                    <div class="card-icon">📚</div>
+                    <h2>Study Timer</h2>
+                    <p>Focused study with breaks</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stopwatch Page -->
+    <div id="stopwatchPage" class="page">
+        <div class="container">
+            <button class="back-btn" onclick="navigateTo('main')">← Back</button>
+            <h1 class="page-title">Stopwatch</h1>
+            <div class="timer-display">
+                <span id="stopwatchDisplay">00:00:00</span>
+            </div>
+            <div class="button-group">
+                <button class="btn-3d btn-primary" id="stopwatchStart">Start</button>
+                <button class="btn-3d btn-secondary" id="stopwatchPause" disabled>Pause</button>
+                <button class="btn-3d btn-danger" id="stopwatchReset">Reset</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Study Timer Page -->
+    <div id="studyTimerPage" class="page">
+        <div class="container">
+            <button class="back-btn" onclick="navigateTo('main')">← Back</button>
+            <h1 class="page-title">Study Timer</h1>
+            
+            <!-- Setup Phase -->
+            <div id="setupPhase">
+                <div class="timer-setup">
+                    <div class="input-group">
+                        <label>Study Duration</label>
+                        <select id="studyDuration" class="select-3d">
+                            <option value="30">30 minutes</option>
+                            <option value="60">1 hour</option>
+                            <option value="90">1 hour 30 minutes</option>
+                            <option value="120">2 hours</option>
+                        </select>
+                    </div>
+                    <div class="input-group" id="breakGroup">
+                        <label>Break Duration (Optional)</label>
+                        <select id="breakDuration" class="select-3d">
+                            <option value="0">No break</option>
+                            <option value="5">5 minutes</option>
+                        </select>
+                    </div>
+                    <button class="btn-3d btn-primary btn-large" id="startStudy">Start Studying</button>
+                </div>
+            </div>
+
+            <!-- Timer Phase -->
+            <div id="timerPhase" style="display: none;">
+                <div class="timer-display">
+                    <div id="timerLabel" class="timer-label">Study Time</div>
+                    <span id="timerDisplay">00:00</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+                <div class="button-group">
+                    <button class="btn-3d btn-danger" id="resetStudy">Reset</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Meme Overlay -->
+    <div id="memeOverlay" class="meme-overlay">
+        <img id="memeImage" src="" alt="Meme">
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="studyCompleteSound" src="study-complete.mp3" preload="auto"></audio>
+    <audio id="breakCompleteSound" src="break-complete.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

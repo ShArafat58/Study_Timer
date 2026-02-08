@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asset Setup Guide - Study Timer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: white;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .warning {
+            background: rgba(255, 193, 7, 0.2);
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 8px;
+        }
+
+        .warning h2 {
+            margin-bottom: 10px;
+            color: #ffc107;
+        }
+
+        .section {
+            margin: 30px 0;
+        }
+
+        .section h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .file-list {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .file-item {
+            padding: 12px;
+            margin: 8px 0;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .file-name {
+            font-weight: bold;
+            color: #4fc3f7;
+        }
+
+        .file-desc {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+
+        .instructions {
+            background: rgba(76, 175, 80, 0.2);
+            border-left: 4px solid #4caf50;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .instructions h3 {
+            color: #4caf50;
+            margin-bottom: 10px;
+        }
+
+        ol {
+            margin-left: 20px;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(145deg, #4caf50, #45a049);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 30px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .tip {
+            background: rgba(33, 150, 243, 0.2);
+            border-left: 4px solid #2196f3;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .tip strong {
+            color: #2196f3;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>📚 Study Timer Setup</h1>
+
+        <div class="warning">
+            <h2>⚠️ Assets Required</h2>
+            <p>Before using the Study Timer, you need to add the required image and audio files to this folder.</p>
+        </div>
+
+        <div class="section">
+            <h2>🖼️ Required Images</h2>
+            <div class="file-list">
+                <div class="file-item">
+                    <div>
+                        <div class="file-name">bg.jpg</div>
+                        <div class="file-desc">Background image - Use a calm, motivating image (1920x1080 or higher
+                            recommended)</div>
+                    </div>
+                </div>
+                <div class="file-item">
+                    <div>
+                        <div class="file-name">meme11.png</div>
+                        <div class="file-desc">First motivation meme for early reset (30 min or 1 hour sessions)</div>
+                    </div>
+                </div>
+                <div class="file-item">
+                    <div>
+                        <div class="file-name">meme12.png</div>
+                        <div class="file-desc">Second motivation meme for early reset (30 min or 1 hour sessions)</div>
+                    </div>
+                </div>
+                <div class="file-item">
+                    <div>
+                        <div class="file-name">meme2.png</div>
+                        <div class="file-desc">Motivation meme for early reset (1.5 or 2 hour sessions)</div>
+                    </div>
+                </div>
+                <div class="file-item">
+                    <div>
+                        <div class="file-name">meme3.png</div>
+                        <div class="file-desc">Reward/celebration meme for completed study sessions</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🔊 Required Audio Files</h2>
+            <div class="file-list">
+                <div class="file-item">
+                    <div>
+                        <div class="file-name">study-complete.mp3</div>
+                        <div class="file-desc">Sound notification when study time finishes (plays for 5 seconds)</div>
+                    </div>
+                </div>
+                <div class="file-item">
+                    <div>
+                        <div class="file-name">break-complete.mp3</div>
+                        <div class="file-desc">Sound notification when break time finishes (plays for 10 seconds)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <h3>📋 Setup Instructions</h3>
+            <ol>
+                <li>Download or create the required image files listed above</li>
+                <li>Download or create the required audio files (MP3 format)</li>
+                <li>Place all files in the <strong>f:\Study Timer</strong> folder</li>
+                <li>Make sure file names match exactly (case-sensitive)</li>
+                <li>Open <strong>index.html</strong> in your browser to start using the app</li>
+            </ol>
+        </div>
+
+        <div class="tip">
+            <strong>💡 Tips for Choosing Assets:</strong>
+            <ul style="margin-left: 20px; margin-top: 10px; line-height: 1.8;">
+                <li><strong>Background:</strong> Choose a calm, non-distracting image (nature, minimalist patterns, or
+                    solid gradients work well)</li>
+                <li><strong>Memes:</strong> Use motivational or humorous images that resonate with your study goals</li>
+                <li><strong>Sounds:</strong> Choose pleasant notification sounds (chimes, bells, or gentle alerts)</li>
+            </ul>
+        </div>
+
+        <div class="tip">
+            <strong>🎨 Where to Find Assets:</strong>
+            <ul style="margin-left: 20px; margin-top: 10px; line-height: 1.8;">
+                <li><strong>Images:</strong> Unsplash, Pexels, or create your own memes</li>
+                <li><strong>Sounds:</strong> Freesound.org, Zapsplat, or record your own</li>
+            </ul>
+        </div>
+
+        <div class="center">
+            <a href="index.html" class="btn">Open Study Timer</a>
+        </div>
+    </div>
+</body>
+
+</html>
